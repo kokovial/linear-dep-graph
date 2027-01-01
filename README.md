@@ -9,11 +9,11 @@ local server process and is never exposed to the browser.
 
 ## Demo
 
-[Try the interactive demo](https://wevial.github.io/linear-dep-graph/) with
+[Try the interactive demo](https://kokovial.github.io/linear-dep-graph/) with
 fictional projects, teams, issues, and dependencies. It runs entirely in the
 browser and does not require a Linear account or API key.
 
-[![Linear Dependency Graph demo showing workflow lanes, dependency arrows, and a selected issue tray](docs/linear-dep-graph-demo.jpg)](https://wevial.github.io/linear-dep-graph/)
+[![Linear Dependency Graph demo showing workflow lanes, dependency arrows, and a selected issue tray](docs/linear-dep-graph-demo.jpg)](https://kokovial.github.io/linear-dep-graph/)
 
 ## What it does
 
@@ -35,7 +35,7 @@ browser and does not require a Linear account or API key.
 ## Quick start
 
 ```bash
-gh repo clone wevial/linear-dep-graph
+gh repo clone kokovial/linear-dep-graph
 cd linear-dep-graph
 cp .env.example .env
 chmod 600 .env
